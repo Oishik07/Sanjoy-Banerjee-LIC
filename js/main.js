@@ -41,13 +41,13 @@ document.addEventListener("DOMContentLoaded", () => {
         
         if (!isTicking) {
             window.requestAnimationFrame(() => {
-                const xOffset = (mouseX - window.innerWidth / 2) * 0.05;
-                const yOffset = (mouseY - window.innerHeight / 2) * 0.05;
+                const xOffset = (mouseX - window.innerWidth / 2) * 0.02;
+                const yOffset = (mouseY - window.innerHeight / 2) * 0.02;
 
                 blobs[0].style.transform = `translate(${xOffset}px, ${yOffset}px)`;
-                blobs[1].style.transform = `translate(${xOffset * 1.5}px, ${yOffset * 1.5}px)`;
-                blobs[2].style.transform = `translate(${xOffset * -0.5}px, ${yOffset * -0.5}px)`;
-                blobs[3].style.transform = `translate(${xOffset * -1}px, ${yOffset * -1}px)`;
+                blobs[1].style.transform = `translate(${xOffset * 1.2}px, ${yOffset * 1.2}px)`;
+                blobs[2].style.transform = `translate(${xOffset * -0.4}px, ${yOffset * -0.4}px)`;
+                blobs[3].style.transform = `translate(${xOffset * -0.8}px, ${yOffset * -0.8}px)`;
                 
                 isTicking = false;
             });

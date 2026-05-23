@@ -10,7 +10,8 @@
   --success: #34c759;
   
   --gold-gradient: linear-gradient(135deg, var(--accent-gold-light) 0%, var(--accent-gold) 50%, var(--accent-gold-dark) 100%);
-  --gold-text-gradient: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%); /* Deep Royal Blue for maximum contrast */
+  /* Updated gold-text to a teal‑blue gradient for stronger contrast */
+  --gold-text-gradient: linear-gradient(135deg, #0ea5e9 0%, #3b82f6 100%);
   --blue-gradient: linear-gradient(135deg, #2c2c2e 0%, #1c1c1e 100%);
   
   --glass-bg: rgba(255, 255, 255, 0.45);
