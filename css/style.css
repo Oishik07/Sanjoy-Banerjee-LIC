@@ -78,9 +78,14 @@ body {
 @keyframes float3 { 0% { transform: translate(0, 0) scale(1); } 100% { transform: translate(5%, -10%) scale(1.15); } }
 
 @media (max-width: 768px) {
-  .blob { filter: blur(70px); opacity: 0.45; }
-  .blob-1 { width: 400px; height: 400px; }
-  .blob-2 { width: 350px; height: 350px; }
+  .blob { filter: blur(30px); opacity: 0.6; animation: none !important; }
+  .blob-1 { width: 300px; height: 300px; animation: none !important; }
+  .blob-2 { width: 250px; height: 250px; animation: none !important; }
+  .blob-3, .blob-4 { animation: none !important; }
+  .pulse-dot { animation: none !important; }
+  .glass-panel { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(255,255,255,0.9); box-shadow: none; }
+  .hover-lift, .hover-lift:hover { box-shadow: none !important; transform: none !important; }
+  .service-card:hover .service-icon { background: var(--accent-gold); transform: none; }
 }
 
 /* Typography & Globals */
